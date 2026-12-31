@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*.local
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Source resume documents contain personal details; keep them out of the public repo
+*.docx

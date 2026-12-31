@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Simplicity is prerequisite for reliability.",
+    "author": "Edsger W. Dijkstra"
+  },
+  {
+    "text": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck"
+  },
+  {
+    "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
+    "author": "Harold Abelson & Gerald Jay Sussman"
+  },
+  {
+    "text": "Premature optimization is the root of all evil.",
+    "author": "Donald Knuth"
+  },
+  {
+    "text": "Everything fails, all the time.",
+    "author": "Werner Vogels"
+  },
+  {
+    "text": "Adding manpower to a late software project makes it later.",
+    "author": "Fred Brooks"
+  },
+  {
+    "text": "There are only two hard things in Computer Science: cache invalidation and naming things.",
+    "author": "Phil Karlton"
+  }
+]
