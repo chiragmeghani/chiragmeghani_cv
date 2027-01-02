@@ -6,7 +6,7 @@ export const profile = {
   github: "https://github.com/chiragmeghani",
   // Add your profile URL to show the LinkedIn links
   linkedin: "",
-  headline: "I architect cloud-connected, API-first platforms and lead the teams that ship them.",
+  headline: "An AI and software architect who builds production-grade, cloud-connected, API-first platforms and leads the teams that ship them.",
   summary:
     "Technical Architect with 19+ years of experience designing and building robust .NET, SQL Server and cloud solutions across healthcare, cloud security, connected buildings and finance. I have worked as an architect for 9+ years, leading teams while staying hands-on.",
   currentRole: "Advisor Application Architect at Gainwell Technologies",
@@ -190,7 +190,7 @@ export const projects = [
 ];
 
 export const skills = [
-  { group: "Languages", items: ["C#", "Python", "SQL", "VB.NET"] },
+  { group: "Languages", items: ["C#", "Python", "SQL"] },
   { group: "Backend & APIs", items: [".NET Core", "Web API", "REST", "ASP.NET MVC", "FastEndpoints", "EF Core", "Entity Framework", "LINQ", "WCF"] },
   { group: "Architecture", items: ["Microservices", "CQRS", "Event-driven design", "MVVM", "Design patterns"] },
   { group: "Cloud & DevOps", items: ["Azure Web Apps", "Azure Functions", "Service Bus", "Event Hubs", "SignalR", "Stream Analytics", "AWS Lambda", "AWS SNS", "EKS", "Docker"] },

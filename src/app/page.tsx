@@ -22,10 +22,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
 
       <div className="container-page py-20 sm:py-28">
-        <p className="font-semibold text-indigo-600 dark:text-indigo-400">
-          {profile.title} · {profile.location}
-        </p>
-        <h1 className="mt-4 text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl dark:text-white">{profile.name}</h1>
+        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl dark:text-white">{profile.name}</h1>
         <p className="mt-6 max-w-3xl text-xl text-slate-800 sm:text-2xl dark:text-slate-200">{profile.headline}</p>
         <p className="muted mt-4 max-w-2xl">Currently {profile.currentRole}.</p>
         <div className="mt-8 flex flex-wrap gap-3">
